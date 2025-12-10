@@ -1,0 +1,33 @@
+body{
+font-family:Verdana, Geneva, Tahoma, sans-serif;
+background-color:beige;
+color:black
+}
+
+h1 {
+text-align:left;
+color: blueviolet;
+font-family: cursive;
+}
+
+a {
+color:blue;
+text-decoration: underline;
+}
+
+a:hover {
+color:darkgreen;
+text-decoration:wavy;
+}
+
+ul li:nth-child(2) {
+background-color:color-mix(in hsl shorter hue, color percentage, color percentage)
+}
+
+p:not(:first-of-type) {
+text-decoration:none;
+}
+
+ul li::before {
+content: "💫";
+}
